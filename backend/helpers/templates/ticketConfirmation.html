@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; background: #f4f4f4; padding: 20px; }
+    .ticket { max-width: 500px; margin: auto; background: #fff; border-radius: 8px; padding: 30px; border-left: 5px solid #2563eb; }
+    .header { color: #2563eb; }
+    .detail { margin: 8px 0; }
+    .detail span { font-weight: bold; }
+    .footer { font-size: 12px; color: #888; margin-top: 20px; border-top: 1px solid #eee; padding-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="ticket">
+    <h2 class="header">Booking Confirmed! 🎬</h2>
+    <p>Hi {{name}}, your tickets are booked.</p>
+    <div class="detail">Film: <span>{{movie}}</span></div>
+    <div class="detail">Venue: <span>{{theatre}}</span></div>
+    <div class="detail">Date: <span>{{date}}</span></div>
+    <div class="detail">Time: <span>{{time}}</span></div>
+    <div class="detail">Seats: <span>{{seats}}</span></div>
+    <div class="detail">Amount Paid: <span>₹{{amount}}</span></div>
+    <div class="detail">Transaction ID: <span>{{transactionid}}</span></div>
+    <div class="footer">Enjoy the movie! — CineTicket Team</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
+# React Router uses client-side routing, so every path must fall back to index.html
+# or a direct visit/refresh on a route like /film/123 would 404 on Netlify's static host.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
